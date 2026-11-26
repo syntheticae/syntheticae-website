@@ -96,6 +96,26 @@ const FEATURES: FeatureCard[] = [
     accent: "#7a4d2a",
     highlight: "#fbbf24",
   },
+  {
+    appId: "trouvaille",
+    appName: "Trouvaille",
+    category: "Camera",
+    icon: "/assets/trouvaille-icon.webp",
+    iconFallback: "/assets/trouvaille-icon.jpg",
+    title: "Live 35mm film viewfinder",
+    accent: "#4f647d",
+    highlight: "#9ab7d6",
+  },
+  {
+    appId: "trouvaille",
+    appName: "Trouvaille",
+    category: "Camera",
+    icon: "/assets/trouvaille-icon.webp",
+    iconFallback: "/assets/trouvaille-icon.jpg",
+    title: "16 editorial print frames",
+    accent: "#4f647d",
+    highlight: "#9ab7d6",
+  },
 ];
 
 interface FeatureStripProps {

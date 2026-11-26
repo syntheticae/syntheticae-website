@@ -12,8 +12,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Syntheticae — Software for a quieter life.",
   description:
-    "Syntheticae is an independent software studio creating small, careful apps for money, focus, words, and memory. Accrual, Rimba, TTS Bareng, and Noticed.",
-  metadataBase: new URL("https://synthetic.ae/"),
+    "Syntheticae is an independent software studio creating small, careful apps for money, focus, words, memory, and light. Accrual, Rimba, TTS Bareng, Noticed, and Trouvaille.",
+  metadataBase: new URL("https://syntheticae-website.thesyntheticae.workers.dev/"),
   alternates: {
     canonical: "/",
   },
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     siteName: "Syntheticae",
     title: "Syntheticae — Software for a quieter life.",
     description:
-      "Syntheticae is an independent software studio creating small, careful apps for money, focus, words, and memory.",
-    url: "https://synthetic.ae/",
+      "Syntheticae is an independent software studio creating small, careful apps for money, focus, words, memory, and light.",
+    url: "https://syntheticae-website.thesyntheticae.workers.dev/",
     images: [
       {
         url: "/og-image.jpg",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Syntheticae — Software for a quieter life.",
     description:
-      "Syntheticae is an independent software studio creating small, careful apps for money, focus, words, and memory.",
+      "Syntheticae is an independent software studio creating small, careful apps for money, focus, words, memory, and light.",
     images: ["/og-image.jpg"],
   },
 };
@@ -54,10 +54,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://synthetic.ae/#studio",
+      "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio",
       "name": "Syntheticae",
-      "url": "https://synthetic.ae/",
-      "logo": "https://synthetic.ae/apple-touch-icon.png",
+      "url": "https://syntheticae-website.thesyntheticae.workers.dev/",
+      "logo": "https://syntheticae-website.thesyntheticae.workers.dev/apple-touch-icon.png",
       "description":
         "At the intersection of logic and imagination. Creating enduring software through the power of synthesis.",
       "sameAs": ["https://instagram.com/synthetic.ae"],
@@ -70,36 +70,52 @@ const jsonLd = {
       "inLanguage": "id",
       "description":
         "Kata-kata, dimainkan bareng. Permainan teka-teki silang multipemain modern dengan 220 bab, 2.652 kata KBBI, papan ko-op langsung, Arena 1v1, dan Daily Rush.",
-      "url": "https://apps.apple.com/app/id6825594780",
-      "installUrl": "https://apps.apple.com/app/id6825594780",
-      "publisher": { "@id": "https://synthetic.ae/#studio" },
+      "url": "https://apps.apple.com/id/app/tts-bareng-teka-teki-silang/id6825594780",
+      "installUrl": "https://apps.apple.com/id/app/tts-bareng-teka-teki-silang/id6825594780",
+      "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
     {
       "@type": "SoftwareApplication",
       "name": "Accrual",
-      "operatingSystem": "iOS",
+      "operatingSystem": "Web, iOS",
       "applicationCategory": "FinanceApplication",
       "description":
         "Where numbers become foresight. Private financial intelligence with voice input, receipt OCR, bank-statement parsing, NFC e-money, Monte Carlo simulation, and FIRE projections.",
-      "publisher": { "@id": "https://synthetic.ae/#studio" },
+      "url": "https://accrual-dashboard.accrual-project-app.workers.dev/",
+      "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
     {
       "@type": "SoftwareApplication",
       "name": "Rimba",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Web",
       "applicationCategory": "ProductivityApplication",
       "description":
         "Where attention becomes a forest. Focus timer where a 3D tree grows in real time, with co-op planting and weekly streaks.",
-      "publisher": { "@id": "https://synthetic.ae/#studio" },
+      "url": "https://apps.apple.com/id/app/rimba-focus-digital-forest/id6825621183",
+      "installUrl": "https://apps.apple.com/id/app/rimba-focus-digital-forest/id6825621183",
+      "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
     {
       "@type": "SoftwareApplication",
       "name": "Noticed",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Web",
       "applicationCategory": "LifestyleApplication",
       "description":
         "Where a passing moment becomes permanent. Field notebook and editorial journal with a 3D spatial bookshelf, manuscript stream, inline highlighter, and Zen Reading Mode.",
-      "publisher": { "@id": "https://synthetic.ae/#studio" },
+      "url": "https://apps.apple.com/id/app/noticed-notes-on-noticing/id6825621463",
+      "installUrl": "https://apps.apple.com/id/app/noticed-notes-on-noticing/id6825621463",
+      "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Trouvaille",
+      "operatingSystem": "iOS",
+      "applicationCategory": "PhotographyApplication",
+      "description":
+        "In the quiet light. A quiet 35mm film camera, darkroom, and editorial composition studio for iPhone.",
+      "url": "https://apps.apple.com/id/app/trouvaille-camera-editor/id6837070541",
+      "installUrl": "https://apps.apple.com/id/app/trouvaille-camera-editor/id6837070541",
+      "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
   ],
 };

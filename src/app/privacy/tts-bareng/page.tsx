@@ -50,9 +50,36 @@ export default function TTSBarengPrivacyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-normal text-white">Kontak</h2>
+            <h2 className="text-xl font-normal text-white">Kebijakan Lengkap &amp; Kontak</h2>
             <p>
-              Jika Anda memiliki pertanyaan mengenai privasi di TTS Bareng, silakan hubungi studio melalui Instagram di{" "}
+              Situs resmi:{" "}
+              <a
+                href="https://tts-bareng-web.akashaaa-id.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-rose-400 transition-colors"
+              >
+                tts-bareng-web.akashaaa-id.workers.dev
+              </a>{" "}
+              &bull; Kebijakan privasi penuh:{" "}
+              <a
+                href="https://tts-bareng-web.akashaaa-id.workers.dev/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-rose-400 transition-colors"
+              >
+                tts-bareng-web.akashaaa-id.workers.dev/privacy
+              </a>
+            </p>
+            <p>
+              Dukungan:{" "}
+              <a
+                href="mailto:mabar.tekatekisilang@gmail.com"
+                className="text-white underline underline-offset-4 hover:text-rose-400 transition-colors"
+              >
+                mabar.tekatekisilang@gmail.com
+              </a>{" "}
+              &bull; Instagram studio:{" "}
               <a
                 href="https://instagram.com/synthetic.ae"
                 target="_blank"

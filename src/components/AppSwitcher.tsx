@@ -37,12 +37,17 @@ const LAYOUT_CONFIGS: Record<string, AppLayoutConfig> = {
     aspect: "aspect-[3/4]", // Tall portrait: displays reader view and paper context
     objectPosition: "object-[center_16%]",
   },
+  trouvaille: {
+    colSpan: "md:col-span-6 md:col-start-4",
+    aspect: "aspect-[4/5]", // Centered portrait showcase for 5th invention
+    objectPosition: "object-[center_18%]",
+  },
 };
 
 export function AppSwitcher({ onOpenDetails }: AppSwitcherProps) {
   const [filter, setFilter] = useState("All");
 
-  const categories = ["All", "Finance", "Focus", "Game", "Notes"];
+  const categories = ["All", "Finance", "Focus", "Game", "Notes", "Camera"];
 
   const filteredApps =
     filter === "All"
@@ -76,7 +81,7 @@ export function AppSwitcher({ onOpenDetails }: AppSwitcherProps) {
             </div>
 
             <h2 className="font-serif font-light text-3xl sm:text-5xl lg:text-7xl leading-[0.95] tracking-[-0.02em] text-white">
-              Four standalone apps,<br />
+              Five standalone apps,<br />
               <span className="it text-[#e85a2a]">shaped for a quieter life</span>.
             </h2>
           </div>

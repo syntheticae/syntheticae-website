@@ -86,7 +86,7 @@ export function Footer({ onSelectApp }: FooterProps) {
                   className="hover:text-[#e85a2a] transition-colors flex items-center gap-2 group text-left cursor-pointer"
                 >
                   <span>Rimba</span>
-                  <span className="text-[10px] font-sans text-white/40 border border-white/15 rounded-full px-2 py-0.5">Focus</span>
+                  <span className="text-[10px] font-sans bg-[#e85a2a]/20 text-[#e85a2a] border border-[#e85a2a]/40 rounded-full px-2 py-0.5 font-medium">Live</span>
                 </button>
               </li>
               <li>
@@ -104,7 +104,16 @@ export function Footer({ onSelectApp }: FooterProps) {
                   className="hover:text-[#e85a2a] transition-colors flex items-center gap-2 group text-left cursor-pointer"
                 >
                   <span>Noticed</span>
-                  <span className="text-[10px] font-sans text-white/40 border border-white/15 rounded-full px-2 py-0.5">Notes</span>
+                  <span className="text-[10px] font-sans bg-[#e85a2a]/20 text-[#e85a2a] border border-[#e85a2a]/40 rounded-full px-2 py-0.5 font-medium">Live</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => onSelectApp ? onSelectApp("trouvaille") : scrollTo("work")}
+                  className="hover:text-[#e85a2a] transition-colors flex items-center gap-2 group text-left cursor-pointer"
+                >
+                  <span>Trouvaille</span>
+                  <span className="text-[10px] font-sans bg-[#e85a2a]/20 text-[#e85a2a] border border-[#e85a2a]/40 rounded-full px-2 py-0.5 font-medium">Live</span>
                 </button>
               </li>
             </ul>
@@ -179,6 +188,14 @@ export function Footer({ onSelectApp }: FooterProps) {
                   className="hover:text-[#e85a2a] transition-colors block"
                 >
                   Noticed Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/privacy/trouvaille"
+                  className="hover:text-[#e85a2a] transition-colors block"
+                >
+                  Trouvaille Privacy Policy
                 </Link>
               </li>
             </ul>

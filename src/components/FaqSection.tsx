@@ -15,11 +15,11 @@ const FAQS: FaqItem[] = [
   },
   {
     q: "Why are all apps offline-first and telemetry-free?",
-    a: "We believe privacy is an architectural principle, not an optional settings toggle. Accrual, Rimba, and Noticed keep 100% of your financial transactions, reading notes, and focus logs in local encrypted vaults. There are zero third-party analytics trackers, no advertising SDKs, and no background tracking.",
+    a: "We believe privacy is an architectural principle, not an optional settings toggle. Accrual, Rimba, Noticed, and Trouvaille keep your financial records, reading notes, focus logs, and photographs local-first on your device. There are zero third-party analytics trackers, no advertising SDKs, and no background tracking.",
   },
   {
-    q: "Is TTS Bareng currently live on the Apple App Store?",
-    a: "Yes. TTS Bareng (Teka Teki Silang) is available today on the iOS App Store. It is a quiet, beautifully crafted multiplayer Indonesian crossword experience featuring daily curated boards, real-time cooperative play, and zero intrusive interstitial ads.",
+    q: "Which Syntheticae apps are live on the Apple App Store?",
+    a: "Rimba, TTS Bareng, Noticed, and Trouvaille are all live today on the iOS App Store. Accrual is live as a web application today while its iOS App Store release completes Apple App Review.",
   },
   {
     q: "Are there subscription traps or in-app advertising?",

@@ -50,9 +50,36 @@ export default function NoticedPrivacyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-normal text-white">Contact</h2>
+            <h2 className="text-xl font-normal text-white">Full Policy &amp; Contact</h2>
             <p>
-              For questions regarding Noticed, reach the studio on Instagram at{" "}
+              Official website:{" "}
+              <a
+                href="https://noticed-web.callipolis-inc.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-[#fbbf24] transition-colors"
+              >
+                noticed-web.callipolis-inc.workers.dev
+              </a>{" "}
+              &bull; Full policy:{" "}
+              <a
+                href="https://noticed-web.callipolis-inc.workers.dev/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-[#fbbf24] transition-colors"
+              >
+                noticed-web.callipolis-inc.workers.dev/privacy
+              </a>
+            </p>
+            <p>
+              Support:{" "}
+              <a
+                href="mailto:sidenotes.inc@gmail.com"
+                className="text-white underline underline-offset-4 hover:text-[#fbbf24] transition-colors"
+              >
+                sidenotes.inc@gmail.com
+              </a>{" "}
+              &bull; Studio Instagram:{" "}
               <a
                 href="https://instagram.com/synthetic.ae"
                 target="_blank"

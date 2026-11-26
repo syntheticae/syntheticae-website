@@ -50,9 +50,36 @@ export default function RimbaPrivacyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-normal text-white">Contact</h2>
+            <h2 className="text-xl font-normal text-white">Full Policy &amp; Contact</h2>
             <p>
-              For questions regarding Rimba, reach the studio on Instagram at{" "}
+              Official website:{" "}
+              <a
+                href="https://rimba-website.jagarimba-tetaplestari.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-[#10b981] transition-colors"
+              >
+                rimba-website.jagarimba-tetaplestari.workers.dev
+              </a>{" "}
+              &bull; Full policy:{" "}
+              <a
+                href="https://rimba-website.jagarimba-tetaplestari.workers.dev/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-[#10b981] transition-colors"
+              >
+                rimba-website.jagarimba-tetaplestari.workers.dev/privacy
+              </a>
+            </p>
+            <p>
+              Support:{" "}
+              <a
+                href="mailto:jagarimba.tetaplestari@gmail.com"
+                className="text-white underline underline-offset-4 hover:text-[#10b981] transition-colors"
+              >
+                jagarimba.tetaplestari@gmail.com
+              </a>{" "}
+              &bull; Studio Instagram:{" "}
               <a
                 href="https://instagram.com/synthetic.ae"
                 target="_blank"

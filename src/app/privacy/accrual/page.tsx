@@ -50,9 +50,36 @@ export default function AccrualPrivacyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-normal text-white">Contact</h2>
+            <h2 className="text-xl font-normal text-white">Full Policy &amp; Contact</h2>
             <p>
-              For questions regarding Accrual, reach the studio on Instagram at{" "}
+              Official website:{" "}
+              <a
+                href="https://accrual-dashboard.accrual-project-app.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-[#e8742a] transition-colors"
+              >
+                accrual-dashboard.accrual-project-app.workers.dev
+              </a>{" "}
+              &bull; Full policy:{" "}
+              <a
+                href="https://accrual-dashboard.accrual-project-app.workers.dev/privacy.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline underline-offset-4 hover:text-[#e8742a] transition-colors"
+              >
+                accrual-dashboard.accrual-project-app.workers.dev/privacy.html
+              </a>
+            </p>
+            <p>
+              Support:{" "}
+              <a
+                href="mailto:accrual.project.app@gmail.com"
+                className="text-white underline underline-offset-4 hover:text-[#e8742a] transition-colors"
+              >
+                accrual.project.app@gmail.com
+              </a>{" "}
+              &bull; Studio Instagram:{" "}
               <a
                 href="https://instagram.com/synthetic.ae"
                 target="_blank"

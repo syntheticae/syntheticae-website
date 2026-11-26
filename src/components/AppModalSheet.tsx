@@ -217,7 +217,7 @@ export function AppModalSheet({ app, onClose }: AppModalSheetProps) {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-[#e85a2a] hover:bg-[#d44e20] text-white font-sans text-xs uppercase tracking-wider font-medium transition-colors shadow-sm cursor-pointer"
                     >
-                      <span>Launch Web App</span>
+                      <span>{app.ctaText || "Visit Website"}</span>
                       <ArrowUpRight className="w-4 h-4" />
                     </a>
                   )}
@@ -227,10 +227,10 @@ export function AppModalSheet({ app, onClose }: AppModalSheetProps) {
                       href={app.appStoreUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/[0.05] hover:bg-white/10 text-white/85 hover:text-white border border-white/15 font-sans text-xs uppercase tracking-wider transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/[0.08] hover:bg-white/15 text-white border border-white/20 font-sans text-xs uppercase tracking-wider font-medium transition-colors cursor-pointer"
                     >
                       <span>App Store</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-white/50" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-white/75" />
                     </a>
                   )}
                 </div>
