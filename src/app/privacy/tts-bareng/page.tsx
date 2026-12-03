@@ -81,7 +81,7 @@ export default function TTSBarengPrivacyPage() {
               </a>{" "}
               &bull; Instagram studio:{" "}
               <a
-                href="https://instagram.com/synthetic.ae"
+                href="https://www.instagram.com/synthetic.ae/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white underline underline-offset-4 hover:text-rose-400 transition-colors"

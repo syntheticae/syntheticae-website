@@ -19,7 +19,7 @@ const FAQS: FaqItem[] = [
   },
   {
     q: "Which Syntheticae apps are live on the Apple App Store?",
-    a: "Rimba, TTS Bareng, Noticed, and Trouvaille are all live today on the iOS App Store. Accrual is live as a web application today while its iOS App Store release completes Apple App Review.",
+    a: "Accrual, Rimba, TTS Bareng, Noticed, and Trouvaille are all live today on the iOS App Store.",
   },
   {
     q: "Are there subscription traps or in-app advertising?",

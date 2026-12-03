@@ -77,7 +77,7 @@ export function Footer({ onSelectApp }: FooterProps) {
                   className="hover:text-[#e85a2a] transition-colors flex items-center gap-2 group text-left cursor-pointer"
                 >
                   <span>Accrual</span>
-                  <span className="text-[10px] font-sans text-white/40 border border-white/15 rounded-full px-2 py-0.5">Finance</span>
+                  <span className="text-[10px] font-sans bg-[#e85a2a]/20 text-[#e85a2a] border border-[#e85a2a]/40 rounded-full px-2 py-0.5 font-medium">Live</span>
                 </button>
               </li>
               <li>
@@ -209,7 +209,7 @@ export function Footer({ onSelectApp }: FooterProps) {
             <ul className="space-y-3 font-sans text-sm sm:text-base font-normal text-[#EDEAE4]/80">
               <li>
                 <a
-                  href="https://instagram.com/synthetic.ae"
+                  href="https://www.instagram.com/synthetic.ae/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#e85a2a] transition-colors inline-flex items-center gap-2"

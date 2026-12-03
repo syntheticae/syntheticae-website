@@ -30,6 +30,8 @@ export interface AppItem {
   ctaText: string;
   webUrl: string;
   appStoreUrl?: string;
+  instagramUrl?: string;
+  instagramHandle?: string;
   privacyUrl: string;
 }
 
@@ -39,7 +41,7 @@ export const APPS_DATA: AppItem[] = [
     name: "Accrual",
     category: "Finance",
     platform: "Web & iOS",
-    status: "Live Web App",
+    status: "Live on iOS & Web",
     isLive: true,
     tagline: "Where numbers become foresight.",
     description:
@@ -73,6 +75,9 @@ export const APPS_DATA: AppItem[] = [
     ],
     ctaText: "Launch Web App",
     webUrl: "https://accrual-dashboard.accrual-project-app.workers.dev/",
+    appStoreUrl: "https://apps.apple.com/id/app/accrual-expense-budget-log/id6825272166",
+    instagramUrl: "https://www.instagram.com/accrual.app/",
+    instagramHandle: "@accrual.app",
     privacyUrl: "/privacy/accrual",
   },
   {
@@ -115,6 +120,8 @@ export const APPS_DATA: AppItem[] = [
     ctaText: "Visit Website",
     webUrl: "https://rimba-website.jagarimba-tetaplestari.workers.dev/",
     appStoreUrl: "https://apps.apple.com/id/app/rimba-focus-digital-forest/id6825621183",
+    instagramUrl: "https://www.instagram.com/rimba.app/",
+    instagramHandle: "@rimba.app",
     privacyUrl: "/privacy/rimba",
   },
   {
@@ -157,6 +164,8 @@ export const APPS_DATA: AppItem[] = [
     ctaText: "Visit Website",
     webUrl: "https://tts-bareng-web.akashaaa-id.workers.dev/",
     appStoreUrl: "https://apps.apple.com/id/app/tts-bareng-teka-teki-silang/id6825594780",
+    instagramUrl: "https://www.instagram.com/mabar.tekatekisilang/",
+    instagramHandle: "@mabar.tekatekisilang",
     privacyUrl: "/privacy/tts-bareng",
   },
   {
@@ -199,6 +208,8 @@ export const APPS_DATA: AppItem[] = [
     ctaText: "Visit Website",
     webUrl: "https://noticed-web.callipolis-inc.workers.dev/",
     appStoreUrl: "https://apps.apple.com/id/app/noticed-notes-on-noticing/id6825621463",
+    instagramUrl: "https://www.instagram.com/noticeed.app/",
+    instagramHandle: "@noticeed.app",
     privacyUrl: "/privacy/noticed",
   },
   {
@@ -241,6 +252,8 @@ export const APPS_DATA: AppItem[] = [
     ctaText: "Visit Website",
     webUrl: "https://trouvaille-web.trouvaillee-app.workers.dev/",
     appStoreUrl: "https://apps.apple.com/id/app/trouvaille-camera-editor/id6837070541",
+    instagramUrl: "https://www.instagram.com/trooou.vaille/",
+    instagramHandle: "@trooou.vaille",
     privacyUrl: "/privacy/trouvaille",
   },
 ];

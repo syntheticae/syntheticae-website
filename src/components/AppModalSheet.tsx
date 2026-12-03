@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { AppItem } from "@/data/apps";
 import { ArrowUpRight, ShieldCheck } from "lucide-react";
+import { InstagramIcon } from "@/components/Icons";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface AppModalSheetProps {
@@ -230,6 +231,19 @@ export function AppModalSheet({ app, onClose }: AppModalSheetProps) {
                       className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/[0.08] hover:bg-white/15 text-white border border-white/20 font-sans text-xs uppercase tracking-wider font-medium transition-colors cursor-pointer"
                     >
                       <span>App Store</span>
+                      <ArrowUpRight className="w-3.5 h-3.5 text-white/75" />
+                    </a>
+                  )}
+
+                  {app.instagramUrl && (
+                    <a
+                      href={app.instagramUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/[0.08] hover:bg-white/15 text-white border border-white/20 font-sans text-xs tracking-wide font-medium transition-colors cursor-pointer"
+                    >
+                      <InstagramIcon className="w-3.5 h-3.5 text-[#e85a2a]" />
+                      <span>{app.instagramHandle || "Instagram"}</span>
                       <ArrowUpRight className="w-3.5 h-3.5 text-white/75" />
                     </a>
                   )}

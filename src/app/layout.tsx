@@ -60,7 +60,7 @@ const jsonLd = {
       "logo": "https://syntheticae-website.thesyntheticae.workers.dev/apple-touch-icon.png",
       "description":
         "At the intersection of logic and imagination. Creating enduring software through the power of synthesis.",
-      "sameAs": ["https://instagram.com/synthetic.ae"],
+      "sameAs": ["https://www.instagram.com/synthetic.ae/"],
     },
     {
       "@type": "SoftwareApplication",
@@ -72,6 +72,7 @@ const jsonLd = {
         "Kata-kata, dimainkan bareng. Permainan teka-teki silang multipemain modern dengan 220 bab, 2.652 kata KBBI, papan ko-op langsung, Arena 1v1, dan Daily Rush.",
       "url": "https://apps.apple.com/id/app/tts-bareng-teka-teki-silang/id6825594780",
       "installUrl": "https://apps.apple.com/id/app/tts-bareng-teka-teki-silang/id6825594780",
+      "sameAs": ["https://www.instagram.com/mabar.tekatekisilang/"],
       "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
     {
@@ -81,7 +82,12 @@ const jsonLd = {
       "applicationCategory": "FinanceApplication",
       "description":
         "Where numbers become foresight. Private financial intelligence with voice input, receipt OCR, bank-statement parsing, NFC e-money, Monte Carlo simulation, and FIRE projections.",
-      "url": "https://accrual-dashboard.accrual-project-app.workers.dev/",
+      "url": "https://apps.apple.com/id/app/accrual-expense-budget-log/id6825272166",
+      "installUrl": "https://apps.apple.com/id/app/accrual-expense-budget-log/id6825272166",
+      "sameAs": [
+        "https://www.instagram.com/accrual.app/",
+        "https://accrual-dashboard.accrual-project-app.workers.dev/",
+      ],
       "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
     {
@@ -93,6 +99,7 @@ const jsonLd = {
         "Where attention becomes a forest. Focus timer where a 3D tree grows in real time, with co-op planting and weekly streaks.",
       "url": "https://apps.apple.com/id/app/rimba-focus-digital-forest/id6825621183",
       "installUrl": "https://apps.apple.com/id/app/rimba-focus-digital-forest/id6825621183",
+      "sameAs": ["https://www.instagram.com/rimba.app/"],
       "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
     {
@@ -104,6 +111,7 @@ const jsonLd = {
         "Where a passing moment becomes permanent. Field notebook and editorial journal with a 3D spatial bookshelf, manuscript stream, inline highlighter, and Zen Reading Mode.",
       "url": "https://apps.apple.com/id/app/noticed-notes-on-noticing/id6825621463",
       "installUrl": "https://apps.apple.com/id/app/noticed-notes-on-noticing/id6825621463",
+      "sameAs": ["https://www.instagram.com/noticeed.app/"],
       "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
     {
@@ -115,6 +123,7 @@ const jsonLd = {
         "In the quiet light. A quiet 35mm film camera, darkroom, and editorial composition studio for iPhone.",
       "url": "https://apps.apple.com/id/app/trouvaille-camera-editor/id6837070541",
       "installUrl": "https://apps.apple.com/id/app/trouvaille-camera-editor/id6837070541",
+      "sameAs": ["https://www.instagram.com/trooou.vaille/"],
       "publisher": { "@id": "https://syntheticae-website.thesyntheticae.workers.dev/#studio" },
     },
   ],
